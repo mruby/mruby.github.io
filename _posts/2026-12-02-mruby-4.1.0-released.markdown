@@ -9,6 +9,14 @@ categories: releases
 
 We are announcing the stable release of mruby 4.0 series - [mruby 4.1.0](https://github.com/mruby/mruby/releases/tag/4.1.0).
 
+**_NOTE_** (added 2026-12-04): until 2026-12-04 the downloads page linked
+GitHub's "Source code" archives, which leave out the Prism parser that
+mruby-compiler carries as a git submodule, so they did not build
+([#7915](https://github.com/mruby/mruby/issues/7915)). Download
+`mruby-4.1.0.tar.gz` (or `.tar.xz`, `.zip`) from the
+[release page](https://github.com/mruby/mruby/releases/tag/4.1.0) instead;
+those archives include Prism.
+
 Describes the new features and changes in mruby 4.1.  
 The main changes in mruby 4.1 are also described in [doc/mruby4.1.md](https://github.com/mruby/mruby/blob/master/doc/mruby4.1.md).
 
